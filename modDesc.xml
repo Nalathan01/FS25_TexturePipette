@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<modDesc descVersion="115">
+<modDesc descVersion="117">
     <author>Nalathan</author>
-    <version>2.2.0.1</version>
+    <version>2.2.1.0</version>
 
     <title>
         <en>Terrain Texture And Object Picker</en>
@@ -35,6 +35,9 @@ Im Baumenü lässt sich mit gedrückter Shift-Taste und dem Mausrad die Pinselgr
 
 GitHub: https://github.com/Nalathan01/FS25_TexturePipette/issues
 Fehlermeldungen bitte nur über GitHub oder Forbidden Mods. Kommentare auf anderen Download-Seiten können nicht gelesen oder beantwortet werden.
+
+Changelog 2.2.1.0:
+- Verbesserte Performance: weniger Arbeit pro Frame, solange das Baumenü nicht geöffnet ist
 
 Changelog 2.2.0.1:
 - Shift + Mausrad im Baumenü: Pinselgröße, Wuchsstufe von Bäumen und Buschgröße umschalten. An der kleinsten und größten Stufe wird angehalten.
@@ -98,6 +101,9 @@ In the construction menu, holding Shift while using the mouse wheel switches the
 GitHub: https://github.com/Nalathan01/FS25_TexturePipette/issues
 Bug reports please only via GitHub or Forbidden Mods. Comments on other download sites cannot be read or answered.
 
+Changelog 2.2.1.0:
+- Improved performance: less work per frame while the build menu is closed
+
 Changelog 2.2.0.1:
 - Shift + mouse wheel in the construction menu: switch brush size, tree growth stage and bush size. Stops at the smallest and largest step.
 
@@ -159,6 +165,9 @@ Dans le menu de construction, maintenir la touche Maj en utilisant la molette pe
 
 GitHub : https://github.com/Nalathan01/FS25_TexturePipette/issues
 Merci de signaler les bugs uniquement via GitHub ou Forbidden Mods. Les commentaires sur les autres sites de téléchargement ne peuvent pas être lus ni traités.
+
+Changelog 2.2.1.0 :
+- Performances améliorées : moins de travail par image tant que le menu de construction est fermé
 
 Changelog 2.2.0.1 :
 - Maj + molette dans le menu de construction : changer la taille du pinceau, le stade de croissance des arbres et la taille des buissons. S'arrête au plus petit et au plus grand niveau.

@@ -1127,8 +1127,13 @@ function MapObjectFinder:update(dt)
     self:updatePersistentArmedStatus()
     self:tpUpdatePipetteResultArea()
     self:tpRestorePipetteDecoratedNames()
-    self:tpTrackActiveConstructionSelection("update")
-    self:tpTrackManualPipetteSelection()
+    self.tpSelectionTrackMs = (self.tpSelectionTrackMs or 0) + dt
+    if self.tpSelectionTrackMs >= 200 then
+        self.tpSelectionTrackMs = 0
+        if self:isConstructionScreenOpen() then
+            self:tpTrackActiveConstructionSelection("update")
+        end
+    end
 end
 
 function MapObjectFinder:updatePersistentArmedStatus()
